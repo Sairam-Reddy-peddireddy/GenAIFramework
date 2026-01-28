@@ -1,0 +1,3 @@
+{"username_field": { "type": "id", "value": "user-name" },
+  "password_field": { "type": "id", "value": "password" },
+  "login_button":   { "type": "id", "value": "login-button" }}
